@@ -1,0 +1,96 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Background */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Center Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass Card */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Status Box */
+.status {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 10px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+}
+
+/* Status Colors */
+.status.online {
+  background-color: #2ecc71;
+}
+
+.status.offline {
+  background-color: #e74c3c;
+}
+
+.status.busy {
+  background-color: #f39c12;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn.online {
+  background-color: #27ae60;
+}
+
+.btn.offline {
+  background-color: #c0392b;
+}
+
+.btn.busy {
+  background-color: #d68910;
+}
